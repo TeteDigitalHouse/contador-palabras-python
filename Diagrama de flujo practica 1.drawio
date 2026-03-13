@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.1">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="272" dy="998" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-2" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="JnZCQqzW4Vqx8VEnPkV3-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="JnZCQqzW4Vqx8VEnPkV3-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-0" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-4" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="JnZCQqzW4Vqx8VEnPkV3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="JnZCQqzW4Vqx8VEnPkV3-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-1" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Mostrar Mensaje: &quot;Porfavor ingrese una palabra&quot;" vertex="1">
+          <mxGeometry height="110" width="150" x="325" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-6" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="JnZCQqzW4Vqx8VEnPkV3-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="JnZCQqzW4Vqx8VEnPkV3-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-3" parent="WIyWlLk6GJQsqaUBKTNV-1" style="rounded=1;whiteSpace=wrap;html=1;" value="Definir la variable cantidad_letras y asignarle la longitud de la palabra_ingresada" vertex="1">
+          <mxGeometry height="90" width="120" x="340" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-8" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="JnZCQqzW4Vqx8VEnPkV3-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="JnZCQqzW4Vqx8VEnPkV3-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-5" parent="WIyWlLk6GJQsqaUBKTNV-1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Mostrar mensaje: &quot;La palabra tiene&quot;, cantidad_letras, &quot;letras.&quot;" vertex="1">
+          <mxGeometry height="120" width="132.5" x="333.75" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="JnZCQqzW4Vqx8VEnPkV3-7" parent="WIyWlLk6GJQsqaUBKTNV-1" style="ellipse;whiteSpace=wrap;html=1;rounded=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Salida" vertex="1">
+          <mxGeometry height="80" width="80" x="360" y="800" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
